@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Alexander James Becoy - Projects</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .project {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+            gap: 2rem;
+            padding: 2.5rem 0;
+        }
+
+        .project-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 0;
+            background: #f1f3f5;
+        }
+
+        .project-logo img {
+            width: 100%;
+            height: auto;
+        }
+
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .project-gallery img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        @media (max-width: 767.98px) {
+            .project {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-sm bg-white border-bottom fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-semibold" href="index.html">Alexander James Becoy</a>
+        <ul class="navbar-nav ms-auto flex-row gap-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+        </ul>
+    </div>
+</nav>
+<main class="container py-5 mt-5" style="max-width: 920px;">
+    <h1 class="display-6 fw-bold mb-2">Projects</h1>
+
+    <article class="project">
+        <div class="project-logo">
+            <img src="img/project-placeholder.svg" alt="AIRSIDE logo placeholder" width="800" height="450">
+        </div>
+        <div>
+            <h2 class="h4">AIRSIDE <span class="text-muted">(SpectX)</span></h2>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="project-gallery">
+                <img src="img/project-placeholder.svg" alt="AIRSIDE image placeholder 1" width="800" height="450" loading="lazy">
+                <img src="img/project-placeholder.svg" alt="AIRSIDE image placeholder 2" width="800" height="450" loading="lazy">
+            </div>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-logo">
+            <img src="img/project-placeholder.svg" alt="TRAICI logo placeholder" width="800" height="450">
+        </div>
+        <div>
+            <h2 class="h4">TRAICI <span class="text-muted">(TU Delft)</span></h2>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="project-gallery">
+                <img src="img/project-placeholder.svg" alt="TRAICI image placeholder 1" width="800" height="450" loading="lazy">
+                <img src="img/project-placeholder.svg" alt="TRAICI image placeholder 2" width="800" height="450" loading="lazy">
+            </div>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-logo">
+            <img src="img/project-placeholder.svg" alt="Moonshot logo placeholder" width="800" height="450">
+        </div>
+        <div>
+            <h2 class="h4">Moonshot <span class="text-muted">(TU Delft)</span></h2>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="project-gallery">
+                <img src="img/project-placeholder.svg" alt="Moonshot image placeholder 1" width="800" height="450" loading="lazy">
+                <img src="img/project-placeholder.svg" alt="Moonshot image placeholder 2" width="800" height="450" loading="lazy">
+            </div>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-logo">
+            <img src="img/project-placeholder.svg" alt="RoBorscht logo placeholder" width="800" height="450">
+        </div>
+        <div>
+            <h2 class="h4">RoBorscht</h2>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="project-gallery">
+                <img src="img/project-placeholder.svg" alt="RoBorscht image placeholder 1" width="800" height="450" loading="lazy">
+                <img src="img/project-placeholder.svg" alt="RoBorscht image placeholder 2" width="800" height="450" loading="lazy">
+            </div>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-logo">
+            <img src="img/project-placeholder.svg" alt="Project MARCH IX logo placeholder" width="800" height="450">
+        </div>
+        <div>
+            <h2 class="h4">Project MARCH IX</h2>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="project-gallery">
+                <img src="img/project-placeholder.svg" alt="Project MARCH IX image placeholder 1" width="800" height="450" loading="lazy">
+                <img src="img/project-placeholder.svg" alt="Project MARCH IX image placeholder 2" width="800" height="450" loading="lazy">
+            </div>
+        </div>
+    </article>
+</main>
+<footer class="text-center text-muted small pb-4">
+    &copy; Alexander James Becoy 2026
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
